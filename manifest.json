@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "X 长文 Markdown 一键排版助手",
-  "version": "1.0.0",
-  "description": "在 X（推特）文章编辑器中一键导入 Markdown，自动排版标题、列表，并自动调用「插入 → 代码」生成带复制按钮的灰框。",
+  "version": "1.2.0",
+  "description": "在 X（推特）文章编辑器中一键导入 Markdown，自动排版标题与列表、原位插入带复制按钮的代码灰框，并将 Markdown 表格自动渲染为高清极简表格图原位插入。",
   "content_scripts": [
     {
       "matches": ["https://x.com/*", "https://twitter.com/*"],
